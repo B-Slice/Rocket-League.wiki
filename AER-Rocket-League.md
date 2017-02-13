@@ -7,7 +7,7 @@ Current main page for AER: https://play.eslgaming.com/team/10916328/
 
 Sunday, 2/12/17:
 
-Win(Bye)
+Win!(Bye)
 
 Loss(_Nfinite_); **Scores:** 2-1, 1-0 
 
