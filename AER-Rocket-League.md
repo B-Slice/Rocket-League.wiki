@@ -1,4 +1,4 @@
-# **AER Rocket League**
+
 Welcome to the Rocket League Updates page! Here you will find out ESL and other results. It will also be a spot to highlight players!
 
 Current main page for AER: https://play.eslgaming.com/team/10916328/
